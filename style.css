@@ -1,0 +1,7 @@
+.navbar-brand{
+    font-family: "Bungee Spice", sans-serif;
+    color: red;
+}
+.navbar{
+   box-shadow: 0 5px 15px rgba(144, 110, 128, 0.5);
+}
